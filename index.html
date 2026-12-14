@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Поддержать канал</title>
+<link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+<div class="wrap">
+  <div class="banner" id="demoBanner" data-i="demo"></div>
+  <div class="top">
+    <a id="watch" class="badge" target="_blank" rel="noopener"></a>
+    <div class="langs" id="langs">
+      <button data-l="uk">UA</button><button data-l="ru">RU</button><button data-l="en">EN</button>
+    </div>
+  </div>
+
+  <div id="notFound" class="card hidden"><b data-i="notFound"></b></div>
+
+  <main id="main">
+    <div class="hero">
+      <div class="avatar" id="avatar"></div>
+      <div><h1 id="chName"></h1><p id="chTag"></p></div>
+    </div>
+
+    <section class="card">
+      <h2 data-i="country"></h2>
+      <div class="row" id="countries"></div>
+      <div class="warn hidden" id="byNote" data-i="by_note"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i="amount"></h2>
+      <div class="row" id="presets"></div>
+      <div class="amount">
+        <input class="field" id="amount" type="number" inputmode="decimal" min="0" step="any" aria-label="amount">
+        <select class="field" id="currency" aria-label="currency"></select>
+      </div>
+      <div class="note" data-i="rateNote"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i="method"></h2>
+      <div class="methods" id="methods"></div>
+      <div class="nets hidden" id="netsBox">
+        <label class="l" data-i="network"></label>
+        <div class="row" id="nets"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i="fees"></h2>
+      <table class="breakdown" id="breakdown"></table>
+      <div id="warnings"></div>
+    </section>
+
+    <section class="card">
+      <input class="field" id="name" maxlength="40" data-ph="name">
+      <textarea class="field" id="message" rows="2" maxlength="200" data-ph="message" style="margin-top:8px;resize:vertical"></textarea>
+    </section>
+
+    <button class="cta" id="go" data-i="support"></button>
+  </main>
+  <footer>Donate demo · RU / UK / EN · <a href="admin.html">admin</a></footer>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="sheet">
+    <h2 style="margin-top:0" data-i="demoTitle"></h2>
+    <p data-i="demoText" class="note"></p>
+    <div id="payInfo"></div>
+    <label class="check"><input type="checkbox" id="voluntary"><span data-i="voluntary"></span></label>
+    <div class="row" style="justify-content:flex-end">
+      <button class="btn" id="cancel" data-i="cancel"></button>
+      <button class="btn primary" id="simulate" data-i="simulate" disabled></button>
+    </div>
+    <div class="ok-msg hidden" id="okMsg" data-i="thanks"></div>
+  </div>
+</div>
+
+<script src="config.js?v=5"></script>
+<script src="calc.js?v=5"></script>
+<script src="i18n.js?v=5"></script>
+<script src="store.js?v=5"></script>
+<script src="app.js?v=5"></script>
+</body>
+</html>
